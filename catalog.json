@@ -61,6 +61,29 @@
           }
         }
       ]
+    },
+    {
+      "guideId": "resident-evil-revelations-2-steam-43",
+      "game": "Resident Evil Revelations 2",
+      "title": "Resident Evil Revelations 2 · 43 достижения Steam",
+      "steamAppId": "287290",
+      "recommendedRevision": 1,
+      "revisions": [
+        {
+          "revision": 1,
+          "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/resident-evil-revelations-2-steam-43-r1/resident-evil-revelations-2-steam-43-r1.zip",
+          "sizeBytes": 27757,
+          "sha256": "3fce27616e5c837d7b07819383c6136aea04fdf57f29fcf8307293d011afd485",
+          "compatibility": {
+            "minOverlayVersion": "0.7.9.4",
+            "testedWith": [
+              "0.7.9.4",
+              "0.7.10",
+              "0.8.0"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
