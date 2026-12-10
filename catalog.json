@@ -75,9 +75,9 @@
     {
       "guideId": "resident-evil-revelations-2-steam-43",
       "game": "Resident Evil Revelations 2",
-      "title": "Resident Evil Revelations 2 · 43 достижения и карты кампании",
+      "title": "Resident Evil Revelations 2 · 43 достижения, карты и чек-листы находок",
       "steamAppId": "287290",
-      "recommendedRevision": 2,
+      "recommendedRevision": 3,
       "revisions": [
         {
           "revision": 1,
@@ -98,6 +98,20 @@
           "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/resident-evil-revelations-2-steam-43-r2/resident-evil-revelations-2-steam-43-r2.zip",
           "sizeBytes": 6190298,
           "sha256": "35f2a8af93d552e38393d3d7de9407bc234a771947b47eb273da5db2e7e106c3",
+          "compatibility": {
+            "minOverlayVersion": "0.7.9.4",
+            "testedWith": [
+              "0.7.9.4",
+              "0.7.10",
+              "0.8.0"
+            ]
+          }
+        },
+        {
+          "revision": 3,
+          "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/resident-evil-revelations-2-steam-43-r3/resident-evil-revelations-2-steam-43-r3.zip",
+          "sizeBytes": 6559472,
+          "sha256": "3326ad17ad41e7752649a5b79aa898715e8364c0860a8d3beecfae1274a2c62e",
           "compatibility": {
             "minOverlayVersion": "0.7.9.4",
             "testedWith": [
