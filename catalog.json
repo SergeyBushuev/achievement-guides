@@ -48,7 +48,7 @@
       "game": "Yakuza: Like a Dragon",
       "title": "Yakuza: Like a Dragon · 63 достижения Steam",
       "steamAppId": "1235140",
-      "recommendedRevision": 2,
+      "recommendedRevision": 3,
       "revisions": [
         {
           "revision": 2,
@@ -58,6 +58,16 @@
           "compatibility": {
             "minOverlayVersion": "0.7.10",
             "testedWith": ["0.7.10", "0.8.0"]
+          }
+        },
+        {
+          "revision": 3,
+          "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/yakuza-like-a-dragon-steam-63-r3/yakuza-like-a-dragon-steam-63-r3.zip",
+          "sizeBytes": 3866219,
+          "sha256": "e770cf70456fc17deac3e535dac569c80e7c6652f143243f459b6a83b40a57b1",
+          "compatibility": {
+            "minOverlayVersion": "0.7.10",
+            "testedWith": ["0.7.10", "0.8.0", "0.8.0.1"]
           }
         }
       ]
