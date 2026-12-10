@@ -1,4 +1,45 @@
 {
   "catalogVersion": 1,
-  "guides": []
+  "guides": [
+    {
+      "guideId": "gta-sa-de-steam-35",
+      "title": "San Andreas DE · 35 достижений и полная карта MapGenie",
+      "game": "Grand Theft Auto: San Andreas – The Definitive Edition",
+      "recommendedRevision": 14,
+      "revisions": [
+        {
+          "revision": 14,
+          "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/gta-sa-de-steam-35-r14/gta-sa-de-steam-35-r14.zip",
+          "sizeBytes": 36522950,
+          "sha256": "33cb601185cd82897a7318914d90e586de38eba50b1d8f5a162dc103b3ca9cee",
+          "compatibility": {
+            "minOverlayVersion": "0.7.10",
+            "testedWith": [
+              "0.7.10"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "guideId": "devil-may-cry-hd-collection-steam",
+      "title": "Devil May Cry HD Collection · 99 достижений и карты",
+      "game": "Devil May Cry HD Collection",
+      "recommendedRevision": 6,
+      "revisions": [
+        {
+          "revision": 6,
+          "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/devil-may-cry-hd-collection-steam-r6/devil-may-cry-hd-collection-steam-r6.zip",
+          "sizeBytes": 3982046,
+          "sha256": "e6c776890340078e591195e3ff029da4aeff5545f43e178c00f4e00c8d9fd614",
+          "compatibility": {
+            "minOverlayVersion": "0.7.10",
+            "testedWith": [
+              "0.7.10"
+            ]
+          }
+        }
+      ]
+    }
+  ]
 }
