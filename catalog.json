@@ -6,7 +6,7 @@
       "title": "San Andreas DE · 35 достижений и полная карта MapGenie",
       "game": "Grand Theft Auto: San Andreas – The Definitive Edition",
       "steamAppId": "1547000",
-      "recommendedRevision": 14,
+      "recommendedRevision": 15,
       "revisions": [
         {
           "revision": 14,
@@ -17,6 +17,18 @@
             "minOverlayVersion": "0.7.10",
             "testedWith": [
               "0.7.10"
+            ]
+          }
+        },
+        {
+          "revision": 15,
+          "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/gta-sa-de-steam-35-r15/gta-sa-de-steam-35-r15.zip",
+          "sizeBytes": 36561496,
+          "sha256": "39ee37866d1edecafe58f826f538542cc285d943df21a9b3bb254c13b47e4902",
+          "compatibility": {
+            "minOverlayVersion": "0.8.1",
+            "testedWith": [
+              "0.8.1"
             ]
           }
         }
@@ -48,7 +60,7 @@
       "game": "Yakuza: Like a Dragon",
       "title": "Yakuza: Like a Dragon · 63 достижения Steam",
       "steamAppId": "1235140",
-      "recommendedRevision": 3,
+      "recommendedRevision": 7,
       "revisions": [
         {
           "revision": 2,
@@ -69,6 +81,18 @@
             "minOverlayVersion": "0.7.10",
             "testedWith": ["0.7.10", "0.8.0", "0.8.0.1"]
           }
+        },
+        {
+          "revision": 7,
+          "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/yakuza-like-a-dragon-steam-63-r7/yakuza-like-a-dragon-steam-63-r7.zip",
+          "sizeBytes": 4393990,
+          "sha256": "ffe2a6dfa59f8d5e63b4aa0bd074c183ebb63e74b68869447741600fe5bfb440",
+          "compatibility": {
+            "minOverlayVersion": "0.8.1",
+            "testedWith": [
+              "0.8.1"
+            ]
+          }
         }
       ]
     },
@@ -77,7 +101,7 @@
       "game": "Resident Evil Revelations 2",
       "title": "Resident Evil Revelations 2 · 43 достижения, карты и чек-листы находок",
       "steamAppId": "287290",
-      "recommendedRevision": 3,
+      "recommendedRevision": 4,
       "revisions": [
         {
           "revision": 1,
@@ -118,6 +142,39 @@
               "0.7.9.4",
               "0.7.10",
               "0.8.0"
+            ]
+          }
+        },
+        {
+          "revision": 4,
+          "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/resident-evil-revelations-2-steam-43-r4/resident-evil-revelations-2-steam-43-r4.zip",
+          "sizeBytes": 6586443,
+          "sha256": "44b3893d3732396fe688b2dbbea8a37a7b6aa9139b5607aa4e39fad412ea176c",
+          "compatibility": {
+            "minOverlayVersion": "0.8.1",
+            "testedWith": [
+              "0.8.1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "guideId": "dying-light-steam-from-save",
+      "title": "Dying Light · после сюжета и три дополнения",
+      "game": "Dying Light",
+      "steamAppId": "239140",
+      "recommendedRevision": 3,
+      "revisions": [
+        {
+          "revision": 3,
+          "url": "https://github.com/SergeyBushuev/achievement-guides/releases/download/dying-light-steam-from-save-r3/dying-light-steam-from-save-r3.zip",
+          "sizeBytes": 92584465,
+          "sha256": "82292173eb961bf11a534b9623d01f8be0572cf2a56aff404a1af14868a85baf",
+          "compatibility": {
+            "minOverlayVersion": "0.8.1",
+            "testedWith": [
+              "0.8.1"
             ]
           }
         }
